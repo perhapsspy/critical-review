@@ -1,26 +1,24 @@
-# Critical Review
+# Design Review
 
-[한국어](README.md)
+[Korean](README.md)
 
-An agent skill for concise reviews of whether code, plans, designs, and related artifacts fulfill their original purpose, are sufficient, and add unnecessary burden. It uses evidence and counterexamples and challenges the findings themselves. It reports when no material issue is found.
+Choose a consequential design direction or review whether a plan, code change, or result serves its original purpose. Preserve adopted decisions and constraints, and use evidence and counterexamples to identify material changes only.
 
 ## Use
 
-Provided to Codex and Claude Code through the shared Project Legibility skill snapshot. See [Project Legibility](https://github.com/perhapsspy/project-legibility#readme) for plugin installation. Local development installation checks are separate from publication.
+Available in Codex and Claude Code through [Project Legibility](https://github.com/perhapsspy/project-legibility#readme).
 
 ```text
-$critical-review Check whether this code and design fulfill the original requirements, what is missing, and what is unnecessary. Do not modify files.
+$design-review Choose an implementation direction using the feature's purpose and adopted constraints.
+$design-review Check whether this code satisfies the original requirements. Report omissions and excess without editing.
 ```
 
-Use for review, re-review, challenging your own proposal, and requested final checks. It does not auto-apply to ordinary implementation, summaries, or wording edits. Review-only requests end with diagnosis; already authorized fixes continue through revalidation.
+Use for open decisions and deliberate reviews. Ordinary implementation, standalone factual lookup, and wording edits use their own workflow. A review-only request ends with diagnosis.
 
-## Source of truth
+## Canonical source
 
-- Distributed contract: [SKILL.md](skills/critical-review/SKILL.md)
-- Korean body: [SKILL.ko.md](skills/critical-review/SKILL.ko.md)
-- Plugin composition and distribution: [Project Legibility](https://github.com/perhapsspy/project-legibility)
-
-This repository owns the skill's meaning, selection conditions, and workflow. The plugin owns snapshots generated from this repository's commits.
+- [SKILL.md](skills/design-review/SKILL.md) · [Korean](skills/design-review/SKILL.ko.md)
+- [Project Legibility](https://github.com/perhapsspy/project-legibility) — composition and distribution
 
 ## License
 
